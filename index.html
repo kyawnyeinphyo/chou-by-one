@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="my">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <title>Chou By One</title>
+  <meta name="description" content="၁၀ ပွဲဆက်ရှုံးပြီးတဲ့နောက် Chou Pro လေးက By One ခေါ်ပြီ။ ရယ်စရာ 3D လက်ဝှေ့ဂိမ်း။" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Chou By One 🥊" />
+  <meta property="og:description" content="AFK ကိုကို၊ Lag ဘုရင်၊ Hook ဆရာ၊ Toxic စာရိုက်သမား… ဘယ်သူ့ကို အရင်ထိုးမလဲ?" />
+  <meta name="theme-color" content="#17122e" />
+  <style>body{color:#fff;background:#17122e}#loading,[data-screen=loading]>*{display:none}[data-screen=loading]>#loading{text-align:center;place-content:center;padding:24px;font:700 20px/1.8 Noto Sans Myanmar,Myanmar Sangam MN,Padauk,system-ui,sans-serif;display:grid;position:fixed;inset:0}</style>
+  <script>addEventListener('error', () => { if (document.body?.dataset.screen === 'loading') document.getElementById('loading').textContent = 'ဂိမ်း ဖွင့်လို့မရဘူး 😢 Browser ကို update လုပ်ပြီး ပြန်စမ်းကြည့်ပါ။'; }, true);</script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥊</text></svg>" />
+  <script type="module" crossorigin src="./assets/index-b5qFgxdp.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-Bmio-TXm.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BMeSqFeF.css">
+</head>
+<body data-screen="loading">
+  <div id="loading">Chou လာနေပြီ… 🥊</div>
+  <canvas id="c"></canvas>
+  <div id="speed"></div>
+  <div id="flash"></div>
+  <div id="fx"></div>
+
+  <div id="hud">
+    <div class="bars">
+      <div class="side">
+        <div class="name">Chou Pro လေး</div>
+        <div class="bar"><i id="hpP-lag" class="lag"></i><i id="hpP"></i></div>
+        <div class="bar ult"><i id="ult"></i></div>
+      </div>
+      <div id="clock">99</div>
+      <div class="side right">
+        <div class="name" id="foeName">AFK ကိုကို</div>
+        <div class="bar"><i id="hpO-lag" class="lag"></i><i id="hpO"></i></div>
+        <span id="badge" hidden></span>
+      </div>
+    </div>
+    <div id="hint"></div>
+    <div id="big"></div>
+    <div id="pad">
+      <div class="grp">
+        <button data-act="dodgeL" aria-label="ဘယ်ဘက်ရှောင်">◀<small>ရှောင်<kbd> A</kbd></small></button>
+        <button data-act="block" aria-label="ကာ">🛡<small>ကာ<kbd> S</kbd></small></button>
+        <button data-act="dodgeR" aria-label="ညာဘက်ရှောင်">▶<small>ရှောင်<kbd> D</kbd></small></button>
+      </div>
+      <div class="grp">
+        <button data-act="punchL" class="hit" aria-label="ဘယ်လက်ထိုး">👊<small>ဘယ်<kbd> J</kbd></small></button>
+        <button data-act="ult" id="ultBtn" aria-label="Ultimate ကန်ချက်">🐉<small>ULT<kbd> L</kbd></small></button>
+        <button data-act="punchR" class="hit" aria-label="ညာလက်ထိုး">👊<small>ညာ<kbd> K</kbd></small></button>
+      </div>
+    </div>
+  </div>
+
+  <button id="intro" class="screen"><span>နှိပ်ပြီး ဝင်ပါ 🥊</span></button>
+
+  <section id="title" class="screen">
+    <h1><span>CHOU</span><b>BY ONE</b></h1>
+    <p>၁၀ ပွဲဆက်ရှုံးပြီးတဲ့နောက်…</p>
+    <button id="start" class="cta">By One လာခဲ့ 🥊</button>
+    <button id="jump" class="link" hidden></button>
+    <button id="devOn" class="link">🛠 Dev mode</button>
+  </section>
+
+  <section id="story" class="screen">
+    <div id="chat"><header>TEAM CHAT</header><div id="lines"></div><footer>ဆက်ရန် နှိပ်ပါ</footer></div>
+    <button id="skip">ကျော်မယ် »</button>
+  </section>
+
+  <section id="result" class="screen">
+    <h2 id="rTitle"></h2><p id="rText"></p><p id="rStats"></p>
+    <p id="rNext"></p>
+    <button id="next" class="cta">By One ဆက်မယ် 🥊</button>
+    <button id="again" class="cta">နောက်တစ်ပွဲ</button>
+  </section>
+
+  <section id="pause"><h2>ခဏနားထားတယ်</h2><button id="resume" class="cta">ဆက်ထိုးမယ်</button></section>
+  <div id="devBadge">DEV</div>
+  <aside id="dev" aria-label="Dev mode"></aside>
+  <div id="tools"><button id="devBtn" aria-label="Dev mode panel">🛠</button><button id="music" aria-label="Music">🎵</button><button id="mute" aria-label="အသံ">🔊</button><button id="pauseBtn" aria-label="ခဏနား">⏸</button></div>
+</body>
+</html>
